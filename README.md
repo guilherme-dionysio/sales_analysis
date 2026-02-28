@@ -57,12 +57,7 @@ sales_analysis/
 - Top 5 products concentrate **6.7%** of total revenue across 9,994 orders
 - Highest average ticket: **Technology** at **$452.71** per sale
 
-## 📊 Output
 
-![Sales by Month](screenshots/01_sales_by_month.png)
-![Top Products](screenshots/02_top_products.png)
-![Sales by Region](screenshots/03_sales_by_region.png)
-![Avg Ticket](screenshots/04_avg_ticket_by_category.png)
 
 ---
 
@@ -91,7 +86,10 @@ Results will be generated in the `output/` folder.
 
 ## 📊 Sample Output
 
-*(Add chart screenshots here after running)*
+![Sales by Month](screenshots/01_sales_by_month.png)
+![Top Products](screenshots/02_top_products.png)
+![Sales by Region](screenshots/03_sales_by_region.png)
+![Avg Ticket](screenshots/04_avg_ticket_by_category.png)
 
 ---
 
